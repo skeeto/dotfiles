@@ -1,6 +1,0 @@
-#!/bin/sh
-set -e
-date="$(date +%Y%m%d)"
-for f in "$@"; do
-    mv "$f" "$date-$f"
-done

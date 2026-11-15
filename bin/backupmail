@@ -1,6 +1,0 @@
-#!/bin/sh
-set -e
-outfile="Maildir-$(date -u +%Y%m%dT%H%M%SZ).tar.zst.enchive"
-printf "%s\n" "$outfile"
-ssh mail tar -Izstd -c --sort=name Maildir | \
-    enchive archive > "$outfile"
