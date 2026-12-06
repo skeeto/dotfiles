@@ -37,10 +37,7 @@ tag blog dev
 
 https://danluu.com/atom.xml
 title Dan Luu
-tag dev blog
-
-https://www.debian.org/News/news
-tag debian list
+tag blog dev
 
 https://www.filfre.net/feed/
 tag blog history essay
@@ -66,31 +63,28 @@ tag blog dev
 https://github.com/rmyorston/busybox-w32/releases.atom
 tag release product
 
-https://backend.deviantart.com/rss.xml?q=by%3AGydw1n
-tag image
-
 https://photo.nullprogram.com/feed/
 title Kelsey Wellons Photography
-tag photo myself
+tag myself image photo
 
 https://loadingartist.com/feed/
 tag comic
 
 https://marc-b-reynolds.github.io/feed.xml
-tag dev blog math
+tag blog dev math
 
 http://www.mazelog.com/rss
-tag math puzzle
+tag release puzzle
 
 https://sourceforge.net/projects/mingw-w64/rss?path=/mingw-w64/mingw-w64-release
 title Mingw-w64 Releases
-tag dev release
+tag release dev
 
 https://nrk.neocities.org/rss.xml
 tag blog dev
 
 https://nullprogram.com/feed/
-tag blog dev myself
+tag myself blog dev
 
 https://devblogs.microsoft.com/oldnewthing/feed
 tag blog dev
@@ -111,7 +105,7 @@ https://possiblywrong.wordpress.com/feed/
 tag blog math puzzle
 
 http://feeds.wnyc.org/radiolab
-tag audio
+tag podcast audio
 
 https://www.smbc-comics.com/comic/rss
 tag comic
@@ -123,7 +117,7 @@ https://xkcd.com/atom.xml
 tag comic
 
 http://hnapp.com/rss?q=host:nullprogram.com
-tag hackernews myself
+tag myself hackernews
 
 https://napcakes.nekoweb.org/atom.xml
 title gardenweb
